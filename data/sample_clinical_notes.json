@@ -1,0 +1,20 @@
+[
+  {
+    "doc_id": "CLIN-001",
+    "doc_type": "discharge_summary",
+    "patient_cohort": "Cardiology",
+    "content": "Patient admitted with mild dyspnea and elevated BNP (480 pg/mL). Echocardiogram showed preserved ejection fraction (EF 55%). Discharged on low-sodium diet, furosemide 20 mg daily, and outpatient cardiology follow-up in 14 days."
+  },
+  {
+    "doc_id": "LAB-002",
+    "doc_type": "lab_report",
+    "patient_cohort": "Endocrinology",
+    "content": "Fasting plasma glucose 142 mg/dL (reference 70-99 mg/dL). HbA1c 7.4% (target <7.0%). Lipid panel: LDL 118 mg/dL, HDL 46 mg/dL, triglycerides 165 mg/dL. Recommend lifestyle modification and metformin titration review."
+  },
+  {
+    "doc_id": "NOTE-003",
+    "doc_type": "clinical_note",
+    "patient_cohort": "Pulmonology",
+    "content": "Spirometry demonstrates mild obstructive ventilatory defect with post-bronchodilator FEV1 improvement of 14%. Prescribed inhaled corticosteroid-LABA combination and spacer technique education."
+  }
+]
