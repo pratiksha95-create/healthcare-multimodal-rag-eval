@@ -1,0 +1,8 @@
+# Core runtime uses Python 3.10+ standard library for zero-setup demo & tests.
+# Optional production integrations:
+# langchain>=0.3.0
+# langgraph>=0.2.0
+# pymilvus>=2.4.0
+# unstructured>=0.15.0
+# ragas>=0.2.0
+# openai>=1.40.0
